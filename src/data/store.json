@@ -1,0 +1,118 @@
+{
+  "users": [
+    {
+      "id": "u-1",
+      "name": "JKK Admin",
+      "email": "demo@jkk.app",
+      "password": "123456"
+    }
+  ],
+  "budgets": [
+    {
+      "year": "2025 - 2026",
+      "totalBudget": 1200000,
+      "amountGiven": 887500,
+      "people": [
+        {
+          "id": "p-1",
+          "name": "Arun Kumar",
+          "amount": 175000
+        },
+        {
+          "id": "p-2",
+          "name": "Meena Lakshmi",
+          "amount": 230000
+        },
+        {
+          "id": "p-3",
+          "name": "Suresh Babu",
+          "amount": 150000
+        },
+        {
+          "id": "p-4",
+          "name": "Priya Devi",
+          "amount": 205000
+        },
+        {
+          "id": "p-5",
+          "name": "Karthik Raj",
+          "amount": 110000
+        },
+        {
+          "id": "p-1776767754514",
+          "name": "dhinesh",
+          "amount": 21223
+        },
+        {
+          "id": "p-1776767799615",
+          "name": "vignesh",
+          "amount": 887878
+        }
+      ]
+    },
+    {
+      "year": "2024 - 2025",
+      "totalBudget": 980000,
+      "amountGiven": 760000,
+      "people": [
+        {
+          "id": "p-6",
+          "name": "Arun Kumar",
+          "amount": 150000
+        },
+        {
+          "id": "p-7",
+          "name": "Meena Lakshmi",
+          "amount": 180000
+        },
+        {
+          "id": "p-8",
+          "name": "Suresh Babu",
+          "amount": 125000
+        },
+        {
+          "id": "p-9",
+          "name": "Priya Devi",
+          "amount": 210000
+        },
+        {
+          "id": "p-10",
+          "name": "Karthik Raj",
+          "amount": 95000
+        }
+      ]
+    },
+    {
+      "year": "2023 - 2024",
+      "totalBudget": 860000,
+      "amountGiven": 620000,
+      "people": [
+        {
+          "id": "p-11",
+          "name": "Arun Kumar",
+          "amount": 120000
+        },
+        {
+          "id": "p-12",
+          "name": "Meena Lakshmi",
+          "amount": 160000
+        },
+        {
+          "id": "p-13",
+          "name": "Suresh Babu",
+          "amount": 110000
+        },
+        {
+          "id": "p-14",
+          "name": "Priya Devi",
+          "amount": 140000
+        },
+        {
+          "id": "p-15",
+          "name": "Karthik Raj",
+          "amount": 90000
+        }
+      ]
+    }
+  ]
+}
